@@ -20,6 +20,8 @@
 
 
 
+<section id="section" class="level1">
+<h1></h1>
 <p>I just released <code>simglm</code> 1.0.1. It adds a way to randomize treatments in equal numbers within each block of a nested design and fixes how <code>compute_statistics()</code> handles two-sided p-values. <a href="https://github.com/lebebr01/simglm/issues/116">Feature request</a> · <a href="https://github.com/lebebr01/simglm/issues/117">Bug report</a></p>
 <section id="randomizing-a-training-trial-within-warehouses" class="level2">
 <h2 class="anchored" data-anchor-id="randomizing-a-training-trial-within-warehouses">Randomizing a training trial within warehouses</h2>
@@ -184,6 +186,7 @@ warehouse Standard New
 <p><code>compute_statistics()</code> now compares an already two-sided p-value directly with the specified alpha. At <code>alpha = 0.05</code>, a replicate with a two-sided p-value of 0.04 now counts as a rejection when estimating power. Version 1.0.0 used a cutoff of 0.025 for that comparison, which could underestimate power. <a href="https://github.com/lebebr01/simglm/issues/117">Issue #117</a></p>
 
 
+</section>
 </section>
 
  ]]></description>
